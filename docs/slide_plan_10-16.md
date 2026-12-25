@@ -123,7 +123,7 @@ charts.
 
 ### Slide Copy
 
-| Category | Definition | Short anonymized example |
+| Category | Definition | Short example (synthetic) |
 |---|---|---|
 | 喜び・満足 | 入手、使用、見た目などへの喜び・満足 | `「やっと一枚買えた、ひと安心」` |
 | 欲望・執着 | 欲しい、探している、集めたいという欲求 | `「星柄のシートが一枚だけ欲しい」` |
@@ -132,6 +132,9 @@ charts.
 | 情報共有 | 入荷、在庫、販売場所・時刻などの共有 | `「ロフト三階に入荷…夕方にはまだ五枚あり」` |
 | 交換・取引 | 譲渡条件、希望品、受渡方法などの提示 | `「【譲】星柄…【求】くま柄…手渡しor郵送」` |
 | 中立 | 上記の感情・行動を明確に読み取れない記述 | `「むかしのシールと似た作りなのかな」` |
+
+Earlier versions of this plan used short anonymized excerpts. They are replaced here
+with sentences written for this document, because the collected posts are not published.
 
 Required note:
 
@@ -151,11 +154,10 @@ smaller size for examples and consistent quotation marks.
 ### Speaker Notes
 
 The categories are not mutually exclusive; multiple emotions or behaviors can
-coexist in one post. The displayed examples were shortened from real text in the
-official Gold Standard by removing account names, mentions, URLs, and image
-links without changing the meaning.
+coexist in one post. The examples in the table above are synthetic. The original
+draft used excerpts shortened from the official Gold Standard.
 
-Evidence for examples, not displayed in Canva:
+Source rows of the original excerpts, not of the synthetic examples above:
 
 | Category | Evidence |
 |---|---|

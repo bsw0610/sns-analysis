@@ -1,7 +1,8 @@
 # R5 sample identity validation
 
-Baseline: public main `ca9d63e84e0668627907b60f656d54c0d4a43102`, verified
-with `git ls-remote`. Worktree: `/private/tmp/sns-r5`; branch:
+Baseline: public main `84bdb21544e83d799e678f8e8beef0596ef2bc9b`, verified
+with `git ls-remote` (hash as renumbered in the 2026-12-26 republication, see
+timeline 5.14). Worktree: `/private/tmp/sns-r5`; branch:
 `research/r5-sample-input-validation`. Existing local main and its unpublished
 137 commits, untracked files, and source data were preserved.
 
@@ -93,7 +94,7 @@ The existing local `benchmark/check_artifact_policy.py` is used only as an
 external verification tool against each new commit's entire tracked tree:
 
 ```sh
-/opt/anaconda3/bin/python3.13 /Users/bsw0610/Desktop/data/benchmark/check_artifact_policy.py --repo-root /private/tmp/sns-r5 --data-output /Users/bsw0610/Desktop/data/data/output --strict
+python3.13 <private-checkout>/benchmark/check_artifact_policy.py --repo-root <candidate-checkout> --data-output <private-checkout>/data/output --strict
 ```
 
 The policy scan checks exact Gold/supplement fragments of at least 32 Unicode

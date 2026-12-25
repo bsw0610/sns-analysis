@@ -31,7 +31,7 @@ left ambiguous between current and legacy code.
 
 | File | Role |
 | --- | --- |
-| `test_sentiment_classifier.py` | 28 regression cases recording real misclassifications that were found and fixed. |
+| `test_sentiment_classifier.py` | 28 regression cases, including misclassifications that were found and fixed, written as synthetic sentences. |
 | `test_slide_number_definitions.py` | Unit tests for the shared metric definitions. |
 | `test_evaluation_report.py` | Regression tests for the Gold 192 evaluation report, on a 192-row corpus it builds itself. |
 | `test_evaluation_inputs.py` | Runs the evaluation script on missing, duplicated, empty or invalid predictions and checks that it refuses them, while valid extra rows leave the report unchanged. |

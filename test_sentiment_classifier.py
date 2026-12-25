@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Regression tests for observed v1 sentiment-classification failure modes."""
+"""Regression tests for observed v1 sentiment-classification failure modes.
+
+The collected posts are not published.  Sentences that came from a post were
+replaced with synthetic ones that fire the same rules with the same score and
+give the same v1 result.
+"""
 
 from __future__ import annotations
 

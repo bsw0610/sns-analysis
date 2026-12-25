@@ -3,7 +3,8 @@
 ## Scope and baseline
 
 Remote `git ls-remote origin refs/heads/main` returned
-`3199ca9e9ec04932f3bb7d75e973a34b3dec405e` (includes T1).
+`c4edef2a5fa23dbaf4b009920b2f26cdbd7fd899` (includes T1; hash as
+renumbered in the 2026-12-26 republication, see timeline 5.14).
 Created `research/r3-input-validation` in `/private/tmp/sns-r3` directly from
 that SHA. The original main was 137 commits ahead and 7 behind the cached
 remote; its untracked diagram files and `tasks/` were left in place.
@@ -90,7 +91,7 @@ entire report byte-identical, covering both metric tables and supplement note.
 Both implementations used the same absolute paths for all six preserved input
 files and the same temporary output path. No display-path normalization or
 string replacement was applied. The baseline module was loaded from `git show
-3199ca9:evaluate_v2_hybrid_192.py`; the final module came from this branch.
+c4edef2:evaluate_v2_hybrid_192.py`; the final module came from this branch.
 All paths are outside both modules' project roots, so both display the same
 absolute paths.
 

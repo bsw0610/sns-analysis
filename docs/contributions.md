@@ -107,8 +107,8 @@ owner's direction and with the owner's approval.
 - Audit of the presentation metrics, and regeneration of the analytical assets
   from validated data
 - The reproducibility checks: deterministic rebuild verification, SHA-256
-  baselines, and the 28 regression cases in `test_sentiment_classifier.py`, each
-  recording a real misclassification that was found and fixed
+  baselines, and the 28 regression cases in `test_sentiment_classifier.py`, which
+  include misclassifications that were found and fixed, written as synthetic sentences
 - The synthetic runnable sample and GitHub Actions CI
 - The documentation and the public repository
 

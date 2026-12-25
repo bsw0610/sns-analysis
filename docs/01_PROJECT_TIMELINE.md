@@ -84,7 +84,7 @@ historical artifacts and must not be mixed with the current baseline.
 | 2026-07-29 | Investigation of total-count discrepancies | 136,301 and 33,988 deemed unreproducible | Confirmed by document |
 | 2026-07-30 | Hybrid baseline established | 110,918 records, Gold 192, reproduction and verification code | Confirmed by Git, documents, and data |
 | 2026-07-30 | Metric definitions and slide redesign | p13–p16 generation and verification procedure | Confirmed by Git |
-| 2026-08-14 | Preservation of latest work and creation of learning branch | `80d47c1`, `relearn/sql-rebuild` | Confirmed by Git |
+| 2026-08-14 | Preservation of latest work and creation of learning branch | `3cca2e0`, `relearn/sql-rebuild` | Confirmed by Git |
 | 2026-08-14 | Portfolio documentation and public-release hygiene | English documentation, Japanese README summary, source-notebook exclusion | Confirmed by Git and documentation |
 
 ## 5. Detailed Timeline
@@ -547,7 +547,7 @@ to be preserved through code, hashes, and repeated-run verification.
 
 ### 5.8 2026-07-30 03:07 — First Git Snapshot
 
-**Commit**: `9545d4e chore: preserve existing Claude Code project`
+**Commit**: `4cd9624 chore: preserve existing Claude Code project`
 
 **Purpose and Decision**
 
@@ -573,7 +573,7 @@ and output files are ignored by `.gitignore`. [GIT]
 
 ### 5.9 2026-07-30 03:46 — Reproducible Hybrid Baseline
 
-**Commit**: `f033a26 feat: make hybrid analysis baseline reproducible`
+**Commit**: `3eb7a4a feat: make hybrid analysis baseline reproducible`
 
 **Problem Identified**
 
@@ -606,7 +606,7 @@ needed to be standardized. [GIT][DOC]
 
 ### 5.10 2026-07-30 04:38 — Standardized Slide Metrics and Gold Source
 
-**Commit**: `cdc6226 fix: standardize slide metrics and gold dataset source`
+**Commit**: `fc4723c fix: standardize slide metrics and gold dataset source`
 
 **Problem Identified**
 
@@ -639,9 +639,9 @@ consistent dimensions and evidence files. [GIT][DOC]
 
 **Commits**
 
-- `4c1fb30 feat: regenerate validated slide assets`
-- `3fd5759 chore: update gitignore`
-- `8fbc218 feat: rework emotion analysis slides 10-16`
+- `635aaa8 feat: regenerate validated slide assets`
+- `9182929 chore: update gitignore`
+- `51d929d feat: rework emotion analysis slides 10-16`
 
 **Purpose**
 
@@ -675,7 +675,7 @@ project. [GIT][DOC]
 
 ### 5.12 2026-08-14 — Preserved Latest Slide Work and Created SQL Relearning Branch
 
-**Commit**: `80d47c1 wip: preserve latest slide regeneration work`
+**Commit**: `3cca2e0 wip: preserve latest slide regeneration work`
 
 **Processing**
 
@@ -687,7 +687,7 @@ project. [GIT][DOC]
 
 ### 5.13 2026-08-14 — Prepared the Repository for Public Portfolio Use
 
-**Commit**: `5a518d7 docs: internationalize portfolio documentation`
+**Commit**: `4fb6a15 docs: internationalize portfolio documentation`
 
 **Changes and Decisions**
 
@@ -721,6 +721,16 @@ feature branches or notebook paths remain in the reachable local history.
 Before immediately recalculating results or replacing them with SQL, reconstruct
 the actual work order and uncertainties scattered across code, Git, data, and
 documentation.
+
+### 5.14 2026-12-26 — Removed Collected Text From the Published History
+
+The public repository was republished with the quoted post excerpts, two account
+names, and the example post IDs in earlier versions replaced by synthetic text or
+placeholders. The order, dates, and authors of the commits up to that point are
+unchanged, and so are their messages except for one outdated paragraph about those
+account names. Their hashes are new. Pull request numbers, commit hashes, and the
+file hash quoted in commit messages refer to the earlier copy of the repository. The 391 locked post IDs in
+`baselines/hybrid_final_exclusions.csv` remain, because the corpus rebuild reads them.
 
 ## 6. Established Decisions
 
@@ -836,4 +846,4 @@ document should follow these principles:
 - User-provided `データ分析タイムライン` operations guide
 - Social Insight keyword configuration manual:
   <https://press-files.userlocal.jp/pdf/social_keyword_setting.pdf>
-- Git commits `9545d4e` through `5a518d7`
+- Git commits `4cd9624` through `4fb6a15`

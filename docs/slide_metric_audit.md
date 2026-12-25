@@ -288,13 +288,13 @@ Verification results:
 Produced by `verify_slide_numbers.py` from the hybrid corpus and
 `gold_standard_192_normalized.csv`. The “Specification” column holds the
 expected values written into the script. They were transcribed from
-`docs/slide_plan_10-16.md` as of 2026-07-30 (commit `cdc6226`, SHA-256 prefix
-`ddc11216e18865e7`), where 95 of the 96 appear; the other is the script's own
+`docs/slide_plan_10-16.md` as of 2026-07-30 (commit `fc4723c`, SHA-256 prefix
+`e3013f93420328f0`), where 95 of the 96 appear; the other is the script's own
 “no overlap” label.
 
 The script does not read the specification. Replacing it with an unrelated file
 leaves all 96 results unchanged (checked 2026-09-17). The specification was
-reworked the same day in `8fbc218` and has been revised since. Allowing for
+reworked the same day in `51d929d` and has been revised since. Allowing for
 thousands separators and dash spacing, 55 of the 96 expected values appear in
 the current version and 41 do not: 33 of the 40 section 2-0 filter figures, 6 of
 the 16 section 2-4 account figures, and one each in sections 2-1 and 2-3. A

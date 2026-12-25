@@ -32,6 +32,9 @@ the manifest, then checked again during verification.
 - `outputs/negotiation-unclassified-20260728/negotiation_expressions_not_exchange_random50.csv`
 - `data/output/random_sample_50_negotiation_not_exchange_202511_202604.csv`
 
+The two slide 16 excerpts are read from `data/output/p16_quote_excerpts.txt`, one
+per line. Like the other inputs it is private and not included here.
+
 ## Outputs
 
 Each run creates the following nine files:

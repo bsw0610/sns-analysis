@@ -2,8 +2,8 @@
 """Task 4 — recompute the chapter 2 figures of docs/slide_plan_10-16.md from the data.
 
 The expected values are written into this script.  They were transcribed from the
-2026-07-30 version of the specification (commit cdc6226, SHA-256 prefix
-ddc11216e18865e7).  The specification itself is never read, so edits made to it
+2026-07-30 version of the specification (commit fc4723c, SHA-256 prefix
+e3013f93420328f0).  The specification itself is never read, so edits made to it
 since then are not checked: a match means the data still produce those figures,
 not that the current specification states them.
 
@@ -296,7 +296,7 @@ def main(
     na = sum(1 for r in results if r[4] == "★検証不可")
     L = ["# 仕様書 第2章 数値照合結果（タスク4）", "",
          "**期待値の出典**: `docs/slide_plan_10-16.md` 2026-07-30版"
-         "（commit `cdc6226`、SHA-256 `ddc11216e18865e7`）。"
+         "（commit `fc4723c`、SHA-256 `e3013f93420328f0`）。"
          "期待値は本スクリプトに記述されており、仕様書は読まない",
          f"**現行仕様書**: `{SPEC}`（SHA-256 `{sha16(SPEC)}`、照合には使用しない）",
          "**コーパス**: `data/output/2511-2604_hybrid.csv` / "

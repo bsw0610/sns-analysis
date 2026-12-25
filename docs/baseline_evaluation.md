@@ -138,6 +138,11 @@ Predictions for the existing 189 rows differ by **0 rows** between the old and h
 > the error patterns below also apply to the Gold 192 result. Individual counts
 > and F1 values in this section are the 189-row figures; the authoritative
 > metrics are in sections 2 and 3.
+>
+> The example sentences in this section are synthetic. The collected posts are
+> not published, so each example was written to receive the same prediction and,
+> where one is shown, the same score as the Gold row it stands in for. `gold=` is
+> the label of that row.
 
 ### 6.1 交換・取引: the only category near operational quality (F1 0.87)
 
@@ -194,7 +199,7 @@ gold=[焦り・競争]  pred=中立(0.00)
 
 The five Gold rows and four predictions do not overlap under the lenient criterion: P=R=F1=0.000. The multi-label criterion recovers one row.
 
-| Gold | v2 prediction | Post excerpt |
+| Gold | v2 prediction | Example (synthetic) |
 |---|---|---|
 | 情報共有 | 中立(0.00) | 駅前の雑貨店が、今週だけ文具コーナーを広げているそうです |
 | 情報共有 | 中立(0.00) | ②駅ビルの文具売り場 立体シールが少しだけありました |

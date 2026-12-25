@@ -80,16 +80,9 @@ PAPER = "#FFFFFF"
 CARD = "#F5F7F9"
 NEUTRAL_BAR = "#D9DEE4"
 
-P16_QUOTE_EXCERPTS = (
-    (
-        "（非公開の引用文1a）"
-        "（非公開の引用文1b）"
-    ),
-    (
-        "（非公開の引用文2a）"
-        "（非公開の引用文2b）"
-    ),
-)
+# Two excerpts of collected posts, one per line.  The posts are not published, so the
+# excerpts stay in the Git-ignored data directory with the other private inputs.
+P16_QUOTE_EXCERPTS_PATH = PROJECT_ROOT / "data/output/p16_quote_excerpts.txt"
 
 
 def sha256(path: Path) -> str:
@@ -975,12 +968,21 @@ def load_negotiation_sample(
     return list(deduplicated.values())
 
 
+def load_quote_excerpts(path: Path = P16_QUOTE_EXCERPTS_PATH) -> list[str]:
+    """Read the two private slide 16 excerpts."""
+    lines = path.read_text(encoding="utf-8").splitlines()
+    excerpts = [line.strip() for line in lines if line.strip()]
+    if len(excerpts) != 2:
+        raise AssertionError(f"Expected 2 excerpts in {path}, found {len(excerpts)}")
+    return excerpts
+
+
 def verified_anonymized_quotes(
     sample_rows: list[dict[str, str]],
 ) -> list[dict[str, object]]:
     """Return exact source excerpts with account-identifying fields omitted."""
     quotes = []
-    for excerpt in P16_QUOTE_EXCERPTS:
+    for excerpt in load_quote_excerpts():
         matching_rows = [
             row
             for row in sample_rows
